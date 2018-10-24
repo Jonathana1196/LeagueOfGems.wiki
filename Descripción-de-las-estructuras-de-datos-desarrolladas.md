@@ -24,15 +24,15 @@ Los bordes son tres tipos.
 2. Borde dirigido: un borde dirigido es un borde unidireccional. Si hay un borde dirigido entre los vértices A y B, entonces el borde (A, B) no es igual al borde (B, A).
 3. Borde ponderado: un borde ponderado es un borde con costo.
 
-* Gráfico no dirigido
+* Grafo no dirigido
 
 Un grafo con solo bordes no dirigidos se dice que es una grafo no dirigido.
 
-* Gráfico dirigido
+* Grafo dirigido
 
 Un grafo con solo bordes dirigidos se dice que es una grafo dirigido.
 
-* Gráfico mixto
+* Grafo mixto
 
 Un grafo con bordes no dirigidos y dirigidos se dice que es un grafo mixto.
 
@@ -72,3 +72,27 @@ Un borde (no dirigido o dirigido) es un bucle automático si sus dos puntos fina
 
 Una ruta es una secuencia de vértices y bordes alternos que comienza en un vértice y termina en un vértice de tal manera que cada borde incide en su vértice predecesor y sucesor.
 
+
+La estructura de datos del gráfico se representa mediante:
+
+1. Matriz de adyacencia 
+2. Matriz de incidencia 
+3. Lista de adyacencia 
+
+### Matriz de adyacencia 
+
+En esta representación, el grafo se puede representar mediante una matriz del tamaño del número total de vértices por el número total de vértices. Eso significa que un grafo con 4 vértices puede representarse usando una matriz de clase 4X4. En esta matriz, tanto las filas como las columnas representan vértices. Esta matriz se rellena con 1 o 0. Aquí, 1 representa un borde desde el vértice de la fila al vértice de la columna y 0 representa que no hay borde desde el vértice de la fila al vértice de la columna. Por ejemplo:
+
+![Grafo No Dirigido](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/GrafoND.jpg)
+
+### Matriz de incidencia
+
+En esta representación, el grafo se puede representar utilizando una matriz de un tamaño igual a el número total de vértices por el número total de bordes. Eso significa que un grafo con 4 vértices y 6 aristas se puede representar usando una matriz de clase 4X6. En esta matriz, las filas representan los vértices y las columnas representan los bordes. Esta matriz se rellena con 0 o 1 o -1. Aquí, 0 representa que el borde de la fila no está conectado al vértice de la columna, 1 representa que el borde de la fila está conectado como el borde saliente al vértice de la columna y -1 representa que el borde de la fila está conectado como el borde entrante al vértice de la columna. Por ejemplo:
+
+![Matriz de incidencia](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/MatrizIncidencia.jpg)
+
+### Lista de adyacencia
+
+En esta representación, cada vértice del grafo contiene una lista de sus vértices adyacentes. Por ejemplo:
+
+![Lista de adyacencia](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/ListaAdyacencia.jpg)
