@@ -78,5 +78,19 @@ Otro método de búsqueda de rutas que es muy útil en el desarrollo de juegos e
 
 Pathfinding puede ser una operación que consume mucho tiempo y consume mucha CPU. Una forma de reducir este problema es precalcular las rutas siempre que sea posible. La navegación de Waypoint reduce este problema al colocar con cuidado los nodos en el entorno del juego y luego utilizar rutas precalculadas o métodos de búsqueda de rutas económicos para moverse entre cada nodo.
 
+## A*
+
+
+
 ## Divide y vencerás
 
+Consiste en descomponer un problema en un conjunto de subproblemas y luego se combinan las soluciones para así obtener la solución al problema original.
+Se divide en 3 etapas:
+
+1. Dividir el problema en subproblemas pequeños.
+2. Conquista los problemas pequeños resolviendolos recursivamente.
+3. Combina las soluciones para obtener la solución global.
+
+Si el subproblema es grande se hace recursión, si el problema es suficientemente pequeño se trata como caso base.
+
+![Conquer](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/DivideConquer.png)
