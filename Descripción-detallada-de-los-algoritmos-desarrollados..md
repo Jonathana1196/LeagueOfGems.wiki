@@ -77,3 +77,6 @@ Otro método de búsqueda de rutas que es muy útil en el desarrollo de juegos e
 ### Waypoint navigation
 
 Pathfinding puede ser una operación que consume mucho tiempo y consume mucha CPU. Una forma de reducir este problema es precalcular las rutas siempre que sea posible. La navegación de Waypoint reduce este problema al colocar con cuidado los nodos en el entorno del juego y luego utilizar rutas precalculadas o métodos de búsqueda de rutas económicos para moverse entre cada nodo.
+
+## Divide y vencerás
+
