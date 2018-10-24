@@ -23,5 +23,5 @@ Greivin Josué Salas Oconitrillo 2017205471
 Ing. Pedro Gutierrez García, M.SI
  
 
-### Fecha: Cartago, CR, octubre 26, 2018
+### Fecha: Cartago, CR, noviembre 02, 2018
 
