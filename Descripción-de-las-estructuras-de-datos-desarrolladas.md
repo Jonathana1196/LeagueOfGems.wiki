@@ -19,6 +19,7 @@ El algoritmo podría ser informalmente descrito siguiendo los siguientes pasos:
 2. Aumentar el árbol por un lado. Llamamos lado a la unión entre dos vértices: de las posibles uniones que pueden conectar el árbol a los vértices que no están aún en el árbol, encontrar el lado de menor distancia y unirlo al árbol.
 3. Repetir el paso 2 (hasta que todos los vértices pertenezcan al árbol).
 
+![PRIM](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/Prim.png)
 
 ## KRUSKAL
 
@@ -36,15 +37,27 @@ Dijkstra tiene dos condiciones:
 1. Si los pesos de las aristas son de valor 1, se utiliza el algoritmo de Breadth-First Search.
 2. Si los pesos son negativos, no se utiliza Dijkstra, sino el algoritmo de Bellman-Ford.
 
+![Dijkstra](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/Dijkstra.gif)
+
 ## PATHFINDING
 
 Son algoritmos para búsquedas de caminos, por lo que no hay una solución única y dependerá mucho del problema. Se aplican principalmente en juegos.
 
-### Básico
+### Basic Pathfinding
 
 Mover un objeto desde una posición inicial hasta una posición deseada.
 para hacer un movimiento más natural se utilizan algoritmos línea-vista, por ejemplo Bresenham. Estos algoritmos no consideran obstáculos.
 
-### Movimiento aleatorio
+* Random movement obstacle avoidance
 
-### Tracing around obstacles
+Es simple y efectivo en ambientes con pocos obstaculos para evadir obstaculos dispersos.
+
+Si en la línea desde el origen hasta el destino no hay obstaculos, la sigue, sino se mueve de forma aleatoria hasta encontrar una que si lo permita.
+
+* Tracing around obstacles
+
+El personaje se mueve utilizando línea-vista hasta encontrarse con un obstaculo, una vez encontrado se cambia a modo "trace" donde procede a seguir el borde del obstaculo. Este proceso se detiene cuando se cruza con la línea desde el origen hasta el destino que se calculo al inicio.
+
+### Breadcrumb Pathfinding
+
+### Wall tracing
