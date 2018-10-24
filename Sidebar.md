@@ -9,3 +9,5 @@
 [Descripción de las estructuras de datos desarrolladas](https://github.com/Jonathana1196/LeagueOfGems/wiki/Descripci%C3%B3n-de-las-estructuras-de-datos-desarrolladas)
 
 [Descripción detallada de los algoritmos desarrollados](https://github.com/Jonathana1196/LeagueOfGems/wiki/Descripci%C3%B3n-detallada-de-los-algoritmos-desarrollados.)
+
+[Bibliografía](https://github.com/Jonathana1196/LeagueOfGems/wiki/Bibliograf%C3%ADa)
