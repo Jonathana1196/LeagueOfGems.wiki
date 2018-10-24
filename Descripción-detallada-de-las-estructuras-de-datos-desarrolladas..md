@@ -1,0 +1,1 @@
+Descripción detallada de las estructuras desarrolladas.
