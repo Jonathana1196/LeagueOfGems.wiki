@@ -43,6 +43,8 @@ Dijkstra tiene dos condiciones:
 
 Son algoritmos para búsquedas de caminos, por lo que no hay una solución única y dependerá mucho del problema. Se aplican principalmente en juegos.
 
+![Pathfinding](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/Pathfinding.png)
+
 ### Basic Pathfinding
 
 Mover un objeto desde una posición inicial hasta una posición deseada.
@@ -50,14 +52,28 @@ para hacer un movimiento más natural se utilizan algoritmos línea-vista, por e
 
 * Random movement obstacle avoidance
 
-Es simple y efectivo en ambientes con pocos obstaculos para evadir obstaculos dispersos.
+Es simple y efectivo en ambientes con pocos obstáculos para evadir obstáculos dispersos.
 
-Si en la línea desde el origen hasta el destino no hay obstaculos, la sigue, sino se mueve de forma aleatoria hasta encontrar una que si lo permita.
+Si en la línea desde el origen hasta el destino no hay obstáculos, la sigue, sino se mueve de forma aleatoria hasta encontrar una que sí lo permita.
 
 * Tracing around obstacles
 
-El personaje se mueve utilizando línea-vista hasta encontrarse con un obstaculo, una vez encontrado se cambia a modo "trace" donde procede a seguir el borde del obstaculo. Este proceso se detiene cuando se cruza con la línea desde el origen hasta el destino que se calculo al inicio.
+El personaje se mueve utilizando línea-vista hasta encontrarse con un obstáculo, una vez encontrado se cambia a modo "trace" donde procede a seguir el borde del obstáculo. Este proceso se detiene cuando se cruza con la línea desde el origen hasta el destino que se calculo al inicio.
 
 ### Breadcrumb Pathfinding
 
+Breadcrumb pathfinding puede hacer que los personajes controlados por computadora parezcan muy inteligentes porque el jugador está creando, sin saberlo, la ruta para el personaje controlado por computadora. Cada vez que el jugador da un paso, deja un marcador invisible, o migajas, en el mundo del juego. Cuando un personaje del juego entra en contacto con una ruta de navegación, la ruta de navegación simplemente comienza a seguir el rastro. El personaje del juego seguirá los pasos del jugador hasta que alcance al jugador. La complejidad del camino y la cantidad de obstáculos en el camino son irrelevantes. El jugador ya ha creado el camino, por lo que no se necesitan cálculos serios.
+
+El método de navegación también es un método eficaz y eficiente para mover grupos de personajes controlados por computadora. En lugar de que cada miembro de un grupo utilice un algoritmo de búsqueda de rutas costoso y que requiere mucho tiempo, simplemente puede hacer que cada miembro siga las rutas de navegación del líder.
+
+### Path following
+
+
+
 ### Wall tracing
+
+Otro método de búsqueda de rutas que es muy útil en el desarrollo de juegos es el rastreo de muros. Al igual que el seguimiento de ruta, este método no calcula una ruta desde un punto de inicio hasta un punto final. El trazado de paredes es más una técnica de exploración.
+
+### Waypoint navigation
+
+Pathfinding puede ser una operación que consume mucho tiempo y consume mucha CPU. Una forma de reducir este problema es precalcular las rutas siempre que sea posible. La navegación de Waypoint reduce este problema al colocar con cuidado los nodos en el entorno del juego y luego utilizar rutas precalculadas o métodos de búsqueda de rutas económicos para moverse entre cada nodo.
