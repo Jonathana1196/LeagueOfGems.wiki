@@ -29,57 +29,108 @@ Los enemigos deben:
 ## Descomposición de cada user story en tareas.
 
 - Historia: Los soldados atenderán las instrucciones para movilizarse.
+
 Tarea: 
+
 Agregar funciones al soldado cuando se da un ataque.
+
 Detectar cuando se le indica moverse.
+
 - Historia: Los soldados interacturan con el medio.
+
 Tarea: Detectar un enemigo.
+
 Atacar al enemigo.
+
 Detectar una colisión.
+
 - Historia: El jugador debe recuperar la gema.
+
 Tarea:
+
 Detectar la gema.
+
 Tomar la gema.
+
 Desbloquear el algoritmo al tomar la gema.
+
 - Historia: Crear obstaculos en los mapas.
+
 Tarea:
+
 Leer una matriz.
+
 Generar los obstaculos con respecto a lo indicado en la matriz.
+
 - Historia: Diseñar tableros funcionales.
+
 Tarea:
+
 Diseñar tablero con medidas ajustadas a la matriz.
+
 - Historia: Crear una base de salida para los soldados.
+
 Tarea:
+
 Identificar los soldados en la matriz o grafo.
+
 Colocar los soldados en la matriz.
+
 En la interfaz demarcar el espacio inicial de los soldados.
+
 - Historia: Adaptar los tableros a los algoritmos que se deben usar.
+
 Tareas: 
+
 Los soldados deben:
+
 - Historia: Tener su propio comportamiento.
+
 Tareas:
+
 - Historia: Ocupar su propio espacio.
+
 Tareas:
+
 - Historia: Responder con el camino más corto hacia un destino.
+
 Tareas:
+
 - Historia: Atacar a discreción.
+
 Tareas:
+
 - Historia: Utilizar poderes que el usuario seleccionará. 
+
 Tareas:
+
 Los enemigos deben:
+
 - Historia: Decidir el nivel de dificutad.
+
 Tareas:
+
 - Historia: Proteger la gema de forma estratégica.
+
 Tareas:
+
 - Historia: Atacar de forma vertical y horizontal.
+
 Tareas:
+
 - Historia: Tener una barra de estamina que muestra que se debilita con cada golpe. 
+
 Tareas:
+
 
 Genéticos:
 - Historia: Crear parámetros de pregeneración.
+
 Tareas:
+
 - Historia: Dar origen a una nueva cepa de ennemigos con mayor fuerza.
+
 Tareas:
+
 
 ## Asignación de tareas a cada miembro del equipo
