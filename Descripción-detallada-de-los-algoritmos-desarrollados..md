@@ -80,7 +80,11 @@ Pathfinding puede ser una operación que consume mucho tiempo y consume mucha CP
 
 ## A*
 
+Un A* es uno de los mejores y más populares técnicas utilizadas en la búsqueda de caminos y recorridos de grafos.
 
+Hablando de manera informal, los algoritmos A *, a diferencia de otras técnicas transversales, tienen "cerebros". Lo que significa es que realmente es un algoritmo inteligente que lo separa de los otros algoritmos convencionales. Este hecho se borra en detalle en las siguientes secciones. Y también vale la pena mencionar que muchos juegos y mapas basados en la web utilizan este algoritmo para encontrar el camino más corto de manera muy eficiente.
+
+![A*](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/AStar.gif)
 
 ## Divide y vencerás
 
