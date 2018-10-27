@@ -82,19 +82,31 @@ En la interfaz demarcar el espacio inicial de los soldados.
 
 Tareas: 
 
+Crear una matriz general para representar el tablero.
+
+Modificar cada uno de los algoritmos, para usar como parámetro la matriz general.
+
 Los soldados deben:
 
 - Historia: Tener su propio comportamiento.
 
 Tareas:
 
+Crear los movimientos independientes de los demás soldados.
+
+Usar ataques seleccionados sólo para ellos.
+
 - Historia: Ocupar su propio espacio.
 
 Tareas:
 
+Mover el soldado y modificar su ubicación actual como una colisión para la vista de los demás soldados.
+
 - Historia: Responder con el camino más corto hacia un destino.
 
 Tareas:
+
+Implementar los atgoritmos Dijkstra
 
 - Historia: Atacar a discreción.
 
