@@ -158,15 +158,25 @@ Atacar a los soldados que esten vertical y horizontal.
 
 Tareas:
 
+Detectar los ataques de los soldados.
+
+Conforme al nivel de ataques, restar en la barra de estamina.
 
 Genéticos:
 - Historia: Crear parámetros de pregeneración.
 
 Tareas:
 
+Guardar datos que serán afectados en la generación.
+
+Utilizar metodos de mutación para crear la siguiente cepa de enemigos.
+
 - Historia: Dar origen a una nueva cepa de ennemigos con mayor fuerza.
 
 Tareas:
 
+Aumentar los atributos de los enemigos de sus ataques.
+
+Colocar con mayor estratégia los enemigos.
 
 ## Asignación de tareas a cada miembro del equipo
