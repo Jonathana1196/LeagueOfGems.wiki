@@ -106,15 +106,29 @@ Mover el soldado y modificar su ubicación actual como una colisión para la vis
 
 Tareas:
 
-Implementar los atgoritmos Dijkstra
+Implementar los atgoritmos Dijkstra, Kruskal, Pathfiding, Prim.
+
+Crear una función que envié una petición para obtener el camino más corto.
+
+Crear una función que responda esta petición y consulte con el algoritmo en el que se encuentre.
 
 - Historia: Atacar a discreción.
 
 Tareas:
 
+Por medio de la matriz detectar los enemigos.
+
+Identificar el ataque seleccionado del soldado.
+
+Atacar continuamente con el ataque seleccionado al enemigo.
+
 - Historia: Utilizar poderes que el usuario seleccionará. 
 
 Tareas:
+
+Crear una barra donde irán los ataques disponibles para el jugador.
+
+Mantener un ataque para todos los soldados al seleccionarlo.
 
 Los enemigos deben:
 
@@ -122,13 +136,23 @@ Los enemigos deben:
 
 Tareas:
 
+Crear en la interfaz la seleccion de dificutad de los enemigos.
+
+Agregar en las funciones de los enemigos aumentos de dificultad.
+
 - Historia: Proteger la gema de forma estratégica.
 
 Tareas:
 
+Por medio del algoritmo genético tomar las posiciones de los enemigos.
+
 - Historia: Atacar de forma vertical y horizontal.
 
 Tareas:
+
+Usar la matriz para detercar los soldados.
+
+Atacar a los soldados que esten vertical y horizontal.
 
 - Historia: Tener una barra de estamina que muestra que se debilita con cada golpe. 
 
