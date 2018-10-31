@@ -90,7 +90,7 @@ Hablando de manera informal, los algoritmos A *, a diferencia de otras técnicas
 
 ![A*](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/AStar.gif)
 
-## Divide y vencerás
+## DIVIDE AND CONQUER
 
 Consiste en descomponer un problema en un conjunto de subproblemas y luego se combinan las soluciones para así obtener la solución al problema original.
 Se divide en 3 etapas:
