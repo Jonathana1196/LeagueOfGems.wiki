@@ -19,6 +19,8 @@ El algoritmo podría ser informalmente descrito siguiendo los siguientes pasos:
 2. Aumentar el árbol por un lado. Llamamos lado a la unión entre dos vértices: de las posibles uniones que pueden conectar el árbol a los vértices que no están aún en el árbol, encontrar el lado de menor distancia y unirlo al árbol.
 3. Repetir el paso 2 (hasta que todos los vértices pertenezcan al árbol).
 
+![PRIM](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/Prim.gif)
+
 ![PRIM](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/Prim.png)
 
 ## KRUSKAL
@@ -26,6 +28,8 @@ El algoritmo podría ser informalmente descrito siguiendo los siguientes pasos:
 Por cada iteración buscamos la arista con el valor más pequeño, se revisa que esta arista no sea parte de un ciclo, y además el algoritmo se debe asegurar que los nodos no se encuentren ya en la lista de nodos visitados, el algoritmo sigue hasta que recorramos todas las aristas  que no provoquen algún problema.
 
 Al acabar el algoritmo, el bosque tiene un solo componente, el cual forma un árbol de expansión mínimo del grafo. En un árbol de expansión mínimo se cumple: la cantidad de aristas del árbol es la cantidad de nodos menos uno.
+
+![Kruskal](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/Kruskal.gif)
 
 ## DIJKSTRA
 
@@ -68,7 +72,7 @@ El método de navegación también es un método eficaz y eficiente para mover g
 
 ### Path following
 
-
+Path following, a menudo se piensa únicamente en el problema de pasar de un punto de partida a un punto de destino deseado. Muchas veces, sin embargo, es necesario mover a los personajes controlados por computadora en el entorno del juego de una manera realista, incluso aunque no tengan un destino final.
 
 ### Wall tracing
 
