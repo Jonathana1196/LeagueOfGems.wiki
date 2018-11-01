@@ -31,6 +31,8 @@ __Genéticos:__
 
 ## Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
 
+![Plan Iteraciones](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/PlanIteraciones.png)
+
 ## Descomposición de cada user story en tareas.
 
 - Historia: Los soldados atenderán las instrucciones para movilizarse.
