@@ -19,7 +19,7 @@ __Los enemigos deben:__
 
 __Genéticos:__
 - Crear parámetros de pregeneración.
-- Dar origen a una nueva cepa de enemigos con mayor fuerza.
+- Enemigos con mayor fuerza al avanzar de nivel.
 
 ## Historias de usuario
 
@@ -142,7 +142,7 @@ Guardar datos que serán afectados en la generación.
 
 Utilizar metodos de mutación para crear la siguiente cepa de enemigos.
 
-- Historia: Dar origen a una nueva cepa de ennemigos con mayor fuerza.
+- Historia: Enemigos con mayor fuerza al avanzar de nivel
 
 Tareas:
 
