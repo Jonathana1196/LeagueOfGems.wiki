@@ -8,7 +8,6 @@
 
 Los soldados deben:
 - Tener comportamiento individual.
-- Ocupar su propio espacio.
 - Responder con el camino más corto hacia un destino.
 - Atacar a discreción.
 - Utilizar poderes que el usuario seleccionará.
@@ -85,17 +84,11 @@ Crear los movimientos independientes de los demás soldados.
 
 Usar ataques seleccionados sólo para ellos.
 
-- Historia: Ocupar su propio espacio.
-
-Tareas:
-
-Mover el soldado y modificar su ubicación actual como una colisión para la vista de los demás soldados.
-
 - Historia: Responder con el camino más corto hacia un destino.
 
 Tareas:
 
-Implementar los atgoritmos Dijkstra, Kruskal, Pathfiding, Prim.
+Implementar los algoritmos Prim, Kruskal, Dijkstra, Pathfinding.
 
 Crear una función que envié una petición para obtener el camino más corto.
 
