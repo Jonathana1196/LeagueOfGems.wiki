@@ -94,7 +94,7 @@ Crear una función que envié una petición para obtener el camino más corto.
 
 Crear una función que responda esta petición y consulte con el algoritmo en el que se encuentre.
 
-- Historia: Atacar a discreción.
+- Historia: Atacar los enemigos.
 
 Tareas:
 
