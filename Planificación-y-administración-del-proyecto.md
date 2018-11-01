@@ -3,10 +3,8 @@
 - Los soldados atenderán las instrucciones para movilizarse.
 - Los soldados interactúan con el medio.
 - El jugador debe recuperar la gema.
-- Crear obstáculos en los mapas.
-- Diseñar tableros funcionales.
-- Crear una base de salida para los soldados.
-- Adaptar los tableros a los algoritmos que se deben usar.
+- Existencia de obstáculos en los mapas.
+- Existencia de una base de salida para los soldados.
 Los soldados deben:
 - Tener su propio comportamiento.
 - Ocupar su propio espacio.
@@ -56,21 +54,15 @@ Tomar la gema.
 
 Desbloquear el algoritmo al tomar la gema.
 
-- Historia: Crear obstaculos en los mapas.
+- Historia: Existencia de obstáculos en los mapas.
 
 Tarea:
 
 Leer una matriz.
 
-Generar los obstaculos con respecto a lo indicado en la matriz.
+Generar los obstáculos con respecto a lo indicado en la matriz.
 
-- Historia: Diseñar tableros funcionales.
-
-Tarea:
-
-Diseñar tablero con medidas ajustadas a la matriz.
-
-- Historia: Crear una base de salida para los soldados.
+- Historia: Existencia de una base de salida para los soldados.
 
 Tarea:
 
@@ -79,14 +71,6 @@ Identificar los soldados en la matriz o grafo.
 Colocar los soldados en la matriz.
 
 En la interfaz demarcar el espacio inicial de los soldados.
-
-- Historia: Adaptar los tableros a los algoritmos que se deben usar.
-
-Tareas: 
-
-Crear una matriz general para representar el tablero.
-
-Modificar cada uno de los algoritmos, para usar como parámetro la matriz general.
 
 Los soldados deben:
 
