@@ -13,7 +13,6 @@ __Los soldados deben:__
 - Utilizar poderes que el usuario seleccionará.
 
 __Los enemigos deben:__
-- Decidir el nivel de dificultad.
 - Proteger la gema de forma estratégica.
 - Atacar de forma vertical y horizontal.
 - Tener una barra de estamina que muestra que se debilita con cada golpe.
@@ -111,14 +110,6 @@ Crear una barra donde irán los ataques disponibles para el jugador.
 Mantener un ataque para todos los soldados al seleccionarlo.
 
 __Los enemigos deben:__
-
-- Historia: Decidir el nivel de dificutad.
-
-Tareas:
-
-Crear en la interfaz la seleccion de dificutad de los enemigos.
-
-Agregar en las funciones de los enemigos aumentos de dificultad.
 
 - Historia: Proteger la gema de forma estratégica.
 
