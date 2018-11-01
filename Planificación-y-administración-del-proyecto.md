@@ -27,6 +27,8 @@ __Genéticos:__
 
 ## Distribución de historias de usuario por criticalidad
 
+![Criticalidad](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/CriticalidadSecuenciaUso.png)
+
 ## Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
 
 ## Descomposición de cada user story en tareas.
