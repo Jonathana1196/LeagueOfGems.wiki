@@ -7,7 +7,7 @@
 - Existencia de una base de salida para los soldados.
 
 Los soldados deben:
-- Tener su propio comportamiento.
+- Tener comportamiento individual.
 - Ocupar su propio espacio.
 - Responder con el camino más corto hacia un destino.
 - Atacar a discreción.
@@ -77,7 +77,7 @@ En la interfaz demarcar el espacio inicial de los soldados.
 
 Los soldados deben:
 
-- Historia: Tener su propio comportamiento.
+- Historia: Tener comportamiento individual.
 
 Tareas:
 
