@@ -5,17 +5,20 @@
 - El jugador debe recuperar la gema.
 - Existencia de obstáculos en los mapas.
 - Existencia de una base de salida para los soldados.
+
 Los soldados deben:
 - Tener su propio comportamiento.
 - Ocupar su propio espacio.
 - Responder con el camino más corto hacia un destino.
 - Atacar a discreción.
 - Utilizar poderes que el usuario seleccionará.
+
 Los enemigos deben:
 - Decidir el nivel de dificultad.
 - Proteger la gema de forma estratégica.
 - Atacar de forma vertical y horizontal.
 - Tener una barra de estamina que muestra que se debilita con cada golpe.
+
  Genéticos:
 - Crear parámetros de pregeneración.
 - Dar origen a una nueva cepa de enemigos con mayor fuerza.
