@@ -6,7 +6,7 @@
 - Existencia de obstáculos en los mapas.
 - Existencia de una base de salida para los soldados.
 
-Los soldados deben:
+* Los soldados deben:
 - Tener comportamiento individual.
 - Responder con el camino más corto hacia un destino.
 - Atacar los enemigos.
