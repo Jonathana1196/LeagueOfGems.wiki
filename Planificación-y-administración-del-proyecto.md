@@ -1,9 +1,9 @@
-## Lista de features e historias de usuario identificados de la especificación
+## Lista de features
 
-- Los soldados atenderán las instrucciones para movvilizarse.
-- Los soldados interacturan con el medio.
+- Los soldados atenderán las instrucciones para movilizarse.
+- Los soldados interactúan con el medio.
 - El jugador debe recuperar la gema.
-- Crear obstaculos en los mapas.
+- Crear obstáculos en los mapas.
 - Diseñar tableros funcionales.
 - Crear una base de salida para los soldados.
 - Adaptar los tableros a los algoritmos que se deben usar.
@@ -14,13 +14,15 @@ Los soldados deben:
 - Atacar a discreción.
 - Utilizar poderes que el usuario seleccionará.
 Los enemigos deben:
-- Decidir el nivel de dificutad.
+- Decidir el nivel de dificultad.
 - Proteger la gema de forma estratégica.
 - Atacar de forma vertical y horizontal.
 - Tener una barra de estamina que muestra que se debilita con cada golpe.
  Genéticos:
 - Crear parámetros de pregeneración.
-- Dar origen a una nueva cepa de ennemigos con mayor fuerza.
+- Dar origen a una nueva cepa de enemigos con mayor fuerza.
+
+## Historias de usuario
 
 ## Distribución de historias de usuario por criticalidad
 
