@@ -12,13 +12,13 @@ __Los soldados deben:__
 - Atacar los enemigos.
 - Utilizar poderes que el usuario seleccionará.
 
-Los enemigos deben:
+__Los enemigos deben:__
 - Decidir el nivel de dificultad.
 - Proteger la gema de forma estratégica.
 - Atacar de forma vertical y horizontal.
 - Tener una barra de estamina que muestra que se debilita con cada golpe.
 
- Genéticos:
+__Genéticos:__
 - Crear parámetros de pregeneración.
 - Dar origen a una nueva cepa de enemigos con mayor fuerza.
 
@@ -72,7 +72,7 @@ Colocar los soldados en la matriz.
 
 En la interfaz demarcar el espacio inicial de los soldados.
 
-Los soldados deben:
+__Los soldados deben:__
 
 - Historia: Tener comportamiento individual.
 
@@ -110,7 +110,7 @@ Crear una barra donde irán los ataques disponibles para el jugador.
 
 Mantener un ataque para todos los soldados al seleccionarlo.
 
-Los enemigos deben:
+__Los enemigos deben:__
 
 - Historia: Decidir el nivel de dificutad.
 
@@ -142,7 +142,7 @@ Detectar los ataques de los soldados.
 
 Conforme al nivel de ataques, restar en la barra de estamina.
 
-Genéticos:
+__Genéticos:__
 - Historia: Crear parámetros de pregeneración.
 
 Tareas:
