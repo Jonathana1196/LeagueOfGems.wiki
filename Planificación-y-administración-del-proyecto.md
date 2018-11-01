@@ -22,6 +22,7 @@ __Genéticos:__
 - Enemigos con mayor fuerza al avanzar de nivel.
 
 ## Historias de usuario
+
 ![Historias de Usuario](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/StoriesUser.png)
 
 ## Distribución de historias de usuario por criticalidad
