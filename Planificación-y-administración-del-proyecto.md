@@ -9,7 +9,7 @@
 Los soldados deben:
 - Tener comportamiento individual.
 - Responder con el camino más corto hacia un destino.
-- Atacar a discreción.
+- Atacar los enemigos.
 - Utilizar poderes que el usuario seleccionará.
 
 Los enemigos deben:
@@ -41,8 +41,6 @@ Detectar cuando se le indica moverse.
 - Historia: Los soldados interacturan con el medio.
 
 Tarea: Detectar un enemigo.
-
-Atacar al enemigo.
 
 Detectar una colisión.
 
