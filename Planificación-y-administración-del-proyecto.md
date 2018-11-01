@@ -5,6 +5,7 @@
 - El jugador debe recuperar la gema.
 - Existencia de obstáculos en los mapas.
 - Existencia de una base de salida para los soldados.
+- Existencia de una barra de estamina en los soldados y enemigos.
 
 __Los soldados deben:__
 - Tener comportamiento individual.
@@ -15,7 +16,6 @@ __Los soldados deben:__
 __Los enemigos deben:__
 - Proteger la gema de forma estratégica.
 - Atacar de forma vertical y horizontal.
-- Tener una barra de estamina que muestra que se debilita con cada golpe.
 
 __Genéticos:__
 - Crear parámetros de pregeneración.
@@ -37,7 +37,7 @@ Agregar funciones al soldado cuando se da un ataque.
 
 Detectar cuando se le indica moverse.
 
-- Historia: Los soldados interacturan con el medio.
+- Historia: Los soldados interactúan con el medio.
 
 Tarea: Detectar un enemigo.
 
@@ -70,6 +70,14 @@ Identificar los soldados en la matriz o grafo.
 Colocar los soldados en la matriz.
 
 En la interfaz demarcar el espacio inicial de los soldados.
+
+- Historia: Existencia de una barra de estamina en los soldados y enemigos.
+
+Tareas:
+
+Detectar los ataques de los contrincantes.
+
+Conforme al nivel de ataques, restar en la barra de estamina.
 
 __Los soldados deben:__
 
@@ -124,14 +132,6 @@ Tareas:
 Usar la matriz para detercar los soldados.
 
 Atacar a los soldados que esten vertical y horizontal.
-
-- Historia: Tener una barra de estamina que muestra que se debilita con cada golpe. 
-
-Tareas:
-
-Detectar los ataques de los soldados.
-
-Conforme al nivel de ataques, restar en la barra de estamina.
 
 __Genéticos:__
 - Historia: Crear parámetros de pregeneración.
