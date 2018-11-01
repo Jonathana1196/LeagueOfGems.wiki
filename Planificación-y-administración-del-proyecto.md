@@ -23,6 +23,8 @@ __Genéticos:__
 
 ## Historias de usuario
 
+![Historias de Usuario](https://github.com/Jonathana1196/LeagueOfGems/blob/master/Resources/UserStories.png)
+
 ## Distribución de historias de usuario por criticalidad
 
 ## Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
