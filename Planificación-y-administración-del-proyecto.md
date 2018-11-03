@@ -160,102 +160,102 @@ Colocar con mayor estratégia los enemigos.
 
 Jonathan:
 
-Agregar funciones al soldado cuando se da un ataque. 
+    Agregar funciones al soldado cuando se da un ataque. 
 
-Atacar al enemigo. 
+    Atacar al enemigo. 
 
-Generar los obstaculos con respecto a lo indicado en la matriz. 
+    Generar los obstaculos con respecto a lo indicado en la matriz. 
 
-Crear una matriz general para representar el tablero. Elías
+    Crear una matriz general para representar el tablero. Elías
 
-Usar ataques seleccionados sólo para ellos. 
+    Usar ataques seleccionados sólo para ellos. 
 
-Implementar los atgoritmos Dijkstra, Kruskal, Pathfiding, Prim. Elías
+    Implementar los atgoritmos Dijkstra, Kruskal, Pathfiding, Prim. Elías
 
-Identificar el ataque seleccionado del soldado. 
+    Identificar el ataque seleccionado del soldado. 
 
-Atacar continuamente con el ataque seleccionado al enemigo. 
+    Atacar continuamente con el ataque seleccionado al enemigo. 
 
-Crear una barra donde irán los ataques disponibles para el jugador. Greivin
+    Crear una barra donde irán los ataques disponibles para el jugador. Greivin
 
-Mantener un ataque para todos los soldados al seleccionarlo. 
+    Mantener un ataque para todos los soldados al seleccionarlo. 
 
-Agregar en las funciones de los enemigos aumentos de dificultad. 
+    Agregar en las funciones de los enemigos aumentos de dificultad. 
 
-Atacar a los soldados que esten vertical y horizontal. Elías
+    Atacar a los soldados que esten vertical y horizontal. Elías
 
-Detectar los ataques de los soldados. Elías
+    Detectar los ataques de los soldados. Elías
 
-Conforme al nivel de ataques, restar en la barra de estamina. 
+    Conforme al nivel de ataques, restar en la barra de estamina. 
 
-Aumentar los atributos de los enemigos de sus ataques. Greivin
+    Aumentar los atributos de los enemigos de sus ataques. Greivin
 
-Colocar con mayor estratégia los enemigos. Greivin
+    Colocar con mayor estratégia los enemigos. Greivin
 
 
 Greivin:
 
-Diseñar tablero con medidas ajustadas a la matriz. 
+    Diseñar tablero con medidas ajustadas a la matriz. 
 
-En la interfaz demarcar el espacio inicial de los soldados. 
+    En la interfaz demarcar el espacio inicial de los soldados. 
 
-Crear una barra donde irán los ataques disponibles para el jugador. Jonathan
+    Crear una barra donde irán los ataques disponibles para el jugador. Jonathan
 
-Crear en la interfaz la seleccion de dificutad de los enemigos. 
+    Crear en la interfaz la seleccion de dificutad de los enemigos. 
 
-Guardar datos que serán afectados en la generación. Elías
+    Guardar datos que serán afectados en la generación. Elías
 
-Utilizar metodos de mutación para crear la siguiente cepa de enemigos. Elías
+    Utilizar metodos de mutación para crear la siguiente cepa de enemigos. Elías
 
-Aumentar los atributos de los enemigos de sus ataques. Jonathan
+    Aumentar los atributos de los enemigos de sus ataques. Jonathan
 
-Colocar con mayor estratégia los enemigos. Jonathan
+    Colocar con mayor estratégia los enemigos. Jonathan
 
 
 Elías:
 
-Detectar cuando se le indica moverse. 
+    Detectar cuando se le indica moverse. 
 
-Detectar un enemigo. 
+    Detectar un enemigo. 
 
-Detectar una colisión. 
+    Detectar una colisión. 
 
-Detectar la gema. 
+    Detectar la gema. 
 
-Tomar la gema. 
+    Tomar la gema. 
 
-Desbloquear el algoritmo al tomar la gema. 
+    Desbloquear el algoritmo al tomar la gema. 
 
-Leer una matriz. 
+    Leer una matriz. 
 
-Identificar los soldados en la matriz o grafo. 
+    Identificar los soldados en la matriz o grafo. 
 
-Colocar los soldados en la matriz. 
+    Colocar los soldados en la matriz. 
 
-Crear una matriz general para representar el tablero. Jonathan
+    Crear una matriz general para representar el tablero. Jonathan
 
-Modificar cada uno de los algoritmos, para usar como parámetro la matriz general. 
+    Modificar cada uno de los algoritmos, para usar como parámetro la matriz general. 
 
-Crear los movimientos independientes de los demás soldados. 
+    Crear los movimientos independientes de los demás soldados. 
 
-Mover el soldado y modificar su ubicación actual como una colisión para la vista de los demás soldados. 
+    Mover el soldado y modificar su ubicación actual como una colisión para la vista de los demás soldados. 
 
-Implementar los atgoritmos Dijkstra, Kruskal, Pathfiding, Prim. Jonathan
+    Implementar los atgoritmos Dijkstra, Kruskal, Pathfiding, Prim. Jonathan
 
-Crear una función que envié una petición para obtener el camino más corto. 
+    Crear una función que envié una petición para obtener el camino más corto. 
 
-Crear una función que responda esta petición y consulte con el algoritmo en el que se encuentre. 
+    Crear una función que responda esta petición y consulte con el algoritmo en el que se encuentre. 
 
-Por medio de la matriz detectar los enemigos. 
+    Por medio de la matriz detectar los enemigos. 
 
-Por medio del algoritmo genético tomar las posiciones de los enemigos. 
+    Por medio del algoritmo genético tomar las posiciones de los enemigos. 
 
-Usar la matriz para detercar los soldados. 
+    Usar la matriz para detercar los soldados. 
 
-Atacar a los soldados que esten vertical y horizontal. Jonathan
+    Atacar a los soldados que esten vertical y horizontal. Jonathan
 
-Detectar los ataques de los soldados. Jonathan
+    Detectar los ataques de los soldados. Jonathan
 
-Guardar datos que serán afectados en la generación. Greivin
+    Guardar datos que serán afectados en la generación. Greivin
 
-Utilizar metodos de mutación para crear la siguiente cepa de enemigos. Greivin
+    Utilizar metodos de mutación para crear la siguiente cepa de enemigos. Greivin
